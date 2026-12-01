@@ -7,7 +7,7 @@ Aplicación web desarrollada con Python y Django para la gestión y administraci
 - Python
 - Django
 - HTML
-- CSS
+- CSS (Bootstrap)
 - JavaScript
 - Base de datos MySQL
 
